@@ -552,49 +552,53 @@ main .story,.story{font-size:clamp(17px,1.5vw,20px)!important;line-height:1.55!i
 @media(max-width:900px){.pm-l{grid-template-columns:1fr 1fr;row-gap:28px}.pm-l>li:before{display:none!important}}
 @media(max-width:560px){.pm-l{grid-template-columns:1fr}}
 </style>
-<style id="rise-video-layout-fix">
-/* Keep both RISE videos aligned, proportional and fully visible. */
+<style id="rise-video-layout-fix-v2">
+/* Full-bleed video on every screen; keep the source ratio so no footage is cropped. */
+.about { padding-bottom: 0 !important; }
 main section.vid,
 section.vid {
-  width: 100vw;
-  max-width: none;
-  margin: 0 0 0 calc(50% - 50vw);
-  padding: 0;
+  display: block;
+  width: 100vw !important;
+  max-width: none !important;
+  margin: 0 0 0 calc(50% - 50vw) !important;
+  padding: 0 !important;
+  line-height: 0;
+  background: transparent !important;
 }
-main section.vid.vid-intro { margin-top: 0 !important; }
+main section.vid.vid-intro {
+  margin-top: 0 !important;
+  padding-top: 0 !important;
+}
 .vid .vw {
-  width: min(100%, calc(72vh * 16 / 9), 1440px);
-  width: min(100%, calc(72svh * 16 / 9), 1440px);
-  max-width: 100%;
-  aspect-ratio: 16 / 9;
-  height: auto;
-  margin: 0 auto;
-  border-radius: 0;
+  display: block;
+  width: 100% !important;
+  max-width: none !important;
+  height: auto !important;
+  aspect-ratio: auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
   overflow: hidden;
-  background: #071846;
-  box-shadow: none;
+  background: transparent !important;
+  box-shadow: none !important;
 }
 .vid .vw video {
   display: block;
-  width: 100%;
-  height: 100%;
-  max-height: 72vh;
-  max-height: 72svh;
-  object-fit: contain;
-  object-position: center center;
-  background: #071846;
+  width: 100% !important;
+  max-width: none !important;
+  height: auto !important;
+  max-height: none !important;
+  aspect-ratio: 16 / 9;
+  object-fit: contain !important;
+  object-position: center top;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
 }
 @media (max-width: 700px) {
-  .vid .vw {
-    width: 100%;
-    aspect-ratio: 16 / 9;
-  }
-  .vid .vw video {
-    width: 100%;
-    height: 100%;
-    max-height: none;
-    object-fit: contain;
-  }
+  main section.vid, section.vid { width: 100vw !important; }
+  .vid .vw, .vid .vw video { width: 100% !important; }
 }
 </style>
 </head><body><div class="case-intro-loader" aria-hidden="true"><div><b>Stanslous Nhau</b><small>UX/UI Designer · Portfolio</small></div></div>
