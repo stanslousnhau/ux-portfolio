@@ -166,15 +166,15 @@ footer{margin-top:80px;padding:26px 0 34px;border-top:1px solid var(--line);disp
 .case-in{padding:18px;gap:0}
 /* Keep the complete mockup visible at its natural proportions.
    The preview grows with the image instead of cropping it into a fixed-height window. */
-.case-preview{width:100%;height:auto;aspect-ratio:auto;border-radius:14px;overflow:visible;display:block;margin-bottom:22px;padding:0;background:transparent;}
-.case-preview img{display:block;width:100%;height:auto;max-width:100%;object-fit:contain;object-position:center;border-radius:12px;}
+.case-preview{width:100%;height:300px;aspect-ratio:4/3;border-radius:14px;overflow:hidden;display:flex;align-items:center;justify-content:center;margin-bottom:22px;padding:18px;box-sizing:border-box;}
+.case-preview img{display:block;width:100%;height:100%;max-width:100%;max-height:100%;object-fit:contain;object-position:center;border-radius:10px;}
 .clinic-preview{background:linear-gradient(135deg,#dceeea 0%,#edf5f2 55%,#d2e5df 100%);padding:18px;}
 .rise-preview{background:radial-gradient(circle at 50% 42%,#f8fbff 0%,#e8efff 58%,#d8e3fa 100%);padding:18px;}
 .clinic-preview img,.rise-preview img{width:100%;height:auto;object-fit:contain;border-radius:10px;}
 @media(max-width:600px){.clinic-preview,.rise-preview{padding:12px;}}
 .case h3{margin-top:0}
-@media(max-width:980px){.grid{grid-template-columns:1fr}.case-preview{height:auto;min-height:0;max-height:none}}
-@media(max-width:600px){.case-in{padding:14px}.case-preview{min-height:0;max-height:none;margin-bottom:18px}}
+@media(max-width:980px){.grid{grid-template-columns:1fr}.case-preview{height:300px;min-height:0;max-height:none}}
+@media(max-width:600px){.case-in{padding:14px}.case-preview{height:230px;min-height:0;max-height:none;margin-bottom:18px}}
 
 /* how I work motion */
 .steps.playing .step[aria-pressed=true]::before{animation:fill 5s linear}
