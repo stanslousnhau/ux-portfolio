@@ -42,6 +42,3 @@ V41 PDF rendering update: desktop case-study pages now use the original PDF in a
 
 
 Case study rendering: case-study PDFs are displayed as high-resolution responsive images rather than embedded PDF viewers, so desktop and mobile use the same crisp full-width presentation. Case-study pages do not include the contact/CV footer.
-
-
-V42 updates: Added Clinic Flow as the second homepage case study, including its supplied case-study page and looping prototype video. Added visual mockup previews to all four homepage case-study cards and adjusted the desktop grid to two columns.

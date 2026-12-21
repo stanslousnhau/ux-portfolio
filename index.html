@@ -146,13 +146,8 @@ footer{margin-top:80px;padding:26px 0 34px;border-top:1px solid var(--line);disp
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.js .rv{opacity:1;transform:none}}
 
 /* case studies */
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
-.case-in{display:flex;flex-direction:column;height:100%;padding:0;border:1px solid var(--line);border-radius:20px;background:linear-gradient(160deg,#0d1536,#080c24);overflow:hidden;transition:transform .3s,border-color .3s,background .3s}
-.case-preview{height:auto;aspect-ratio:16/9;display:grid;place-items:center;overflow:hidden;background:#080c24;border-bottom:1px solid var(--line)}
-.case-preview img{display:block;width:100%;height:100%;object-fit:contain;transition:transform .55s cubic-bezier(.2,.8,.2,1)}
-.case:hover .case-preview img{transform:scale(1.035)}
-.case-preview.clinic-preview{background:#dce9e6}
-.case-copy{display:flex;flex-direction:column;flex:1;padding:20px 22px 22px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.case-in{display:flex;flex-direction:column;height:100%;padding:22px;border:1px solid var(--line);border-radius:20px;background:linear-gradient(160deg,#0d1536,#080c24);transition:transform .3s,border-color .3s,background .3s}
 .case:hover .case-in{transform:translateY(-5px);border-color:var(--blue);background:linear-gradient(160deg,#122056,#0a1030)}
 .ctop{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:18px}
 .cn{font:400 38px/1 var(--disp);color:transparent;-webkit-text-stroke:1.2px var(--blue-l)}
@@ -163,7 +158,21 @@ footer{margin-top:80px;padding:26px 0 34px;border-top:1px solid var(--line);disp
 .role{font-size:12px;color:#dfe5fb}
 .go{flex:none;width:34px;height:34px;border-radius:50%;background:var(--blue);display:grid;place-items:center;font-size:15px;transition:transform .25s,background .25s}
 .case:hover .go{transform:translateX(4px) rotate(-45deg);background:#fff;color:var(--blue)}
-@media(max-width:700px){.grid{grid-template-columns:1fr}.case-in{height:auto}}
+@media(max-width:980px){.grid{grid-template-columns:1fr}.case-in{height:auto}}
+
+
+/* Featured case-study cards: Clinic Flow first, with fitted visual previews. */
+.grid{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch;gap:22px}
+.case-in{padding:18px;gap:0}
+.case-preview{width:100%;height:230px;aspect-ratio:16/9;border-radius:14px;overflow:hidden;display:grid;place-items:center;margin-bottom:22px;}
+.case-preview img{display:block;width:100%;height:100%;object-fit:contain;}
+.clinic-preview{background:linear-gradient(135deg,#dceeea 0%,#edf5f2 55%,#d2e5df 100%);padding:10px;}
+.clinic-preview img{width:100%;height:100%;object-fit:contain;border-radius:8px;}
+.rise-preview{background:radial-gradient(circle at 50% 42%,#f8fbff 0%,#e8efff 58%,#d8e3fa 100%);padding:8px 16px;}
+.rise-preview img{width:92%;height:100%;object-fit:contain;}
+.case h3{margin-top:0}
+@media(max-width:980px){.grid{grid-template-columns:1fr}.case-preview{height:auto;min-height:210px;max-height:260px}}
+@media(max-width:600px){.case-in{padding:14px}.case-preview{min-height:190px;margin-bottom:18px}.rise-preview{padding:8px 12px}}
 
 /* how I work motion */
 .steps.playing .step[aria-pressed=true]::before{animation:fill 5s linear}
@@ -204,12 +213,10 @@ footer{margin-top:80px;padding:26px 0 34px;border-top:1px solid var(--line);disp
 <section id="work"><div class="w">
   <div class="eyebrow rv">Selected work</div>
   <h2 class="t rv">Projects built from curiosity and evidence</h2>
-  <p class="sub rv">Three projects spanning product design, UX research and systems thinking. Open a project to see the decisions, process and final experience.</p>
+  <p class="sub rv">Two featured projects spanning product design and service experience. Open a project to see the decisions, process and final experience.</p>
   <div class="grid">
-    <article class="case rv"><a class="case-in" href="rise.html"><div class="case-preview"><img src="assets/rise-mockup.png" alt="RISE mobile app mockup preview" loading="lazy"></div><div class="case-copy"><div class="ctop"><span class="cn">01</span><span class="tag">Product / UX</span></div><h3>RISE: Real Income, Steady Earnings</h3><p>Designing financial breathing room for young South Africans navigating the first months after a first paycheck.</p><div class="cfoot"><span class="role">Individual contributor · Financial wellbeing concept</span><b class="go" aria-hidden="true">→</b></div></div></a></article>
-    <article class="case rv"><a class="case-in" href="clinic-flow.html"><div class="case-preview clinic-preview"><img src="assets/clinic-flow-mockup.jpg" alt="Clinic Flow desktop patient queue board mockup preview" loading="lazy"></div><div class="case-copy"><div class="ctop"><span class="cn">02</span><span class="tag">Service / UX</span></div><h3>Clinic Flow</h3><p>Designing a patient flow system for South African public clinics, with a live queue, privacy safeguards and offline resilience.</p><div class="cfoot"><span class="role">UX/UI designer · Healthcare service concept</span><b class="go" aria-hidden="true">→</b></div></div></a></article>
-    <article class="case rv"><a class="case-in" href="velocity.html"><div class="case-preview"><img src="assets/velocity-mockup.png" alt="Velocity Rewards app mockup preview" loading="lazy"></div><div class="case-copy"><div class="ctop"><span class="cn">03</span><span class="tag">Product / MVP</span></div><h3>Velocity Rewards MVP</h3><p>Reimagining fuel rewards around visible value, flexible redemption, payment freedom and intentional digital tipping.</p><div class="cfoot"><span class="role">Individual contributor · Rewards experience concept</span><b class="go" aria-hidden="true">→</b></div></div></a></article>
-    <article class="case rv"><a class="case-in" href="enterprise-api.html"><div class="case-preview"><img src="assets/enterprise-api-mockup.png" alt="Enterprise API ecosystem research mockup preview" loading="lazy"></div><div class="case-copy"><div class="ctop"><span class="cn">04</span><span class="tag">Research / Strategy</span></div><h3>Enterprise API Ecosystem Research</h3><p>Why API discovery, reuse and collaboration broke down inside a leading South African financial services organisation. I led 9 of 16 interviews and helped surface six themes.</p><div class="cfoot"><span class="role">UX Designer · Research and synthesis</span><b class="go" aria-hidden="true">→</b></div></div></a></article>
+    <article class="case rv"><a class="case-in" href="clinic-flow.html"><div class="case-preview clinic-preview"><img src="assets/clinic-flow-mockup.jpg" alt="Clinic Flow patient queue dashboard preview" loading="lazy"></div><div class="ctop"><span class="cn">01</span><span class="tag">Product / Service Design</span></div><h3>Clinic Flow</h3><p>Designing a clearer clinic operations experience to help staff monitor patient flow, manage queues and respond to delays.</p><div class="cfoot"><span class="role">Product design · Clinic operations concept</span><b class="go" aria-hidden="true">→</b></div></a></article>
+    <article class="case rv"><a class="case-in" href="rise.html"><div class="case-preview rise-preview"><img src="assets/rise-mockup.png" alt="RISE mobile banking app mockups" loading="lazy"></div><div class="ctop"><span class="cn">02</span><span class="tag">Product / UX</span></div><h3>RISE: Real Income, Steady Earnings</h3><p>Designing financial breathing room for young South Africans navigating the first months after a first paycheck.</p><div class="cfoot"><span class="role">Individual contributor · Financial wellbeing concept</span><b class="go" aria-hidden="true">→</b></div></a></article>
   </div>
 </div></section>
 
