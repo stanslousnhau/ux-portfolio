@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Stanslous Nhau | UX Designer</title>
 <meta name="description" content="Stanslous Nhau is a UX Designer with a BCom in Statistics, using research and quantitative reasoning to make better product decisions.">
-<meta name="theme-color" content="#06091a">
+<meta name="theme-color" content="#ffffff">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Poppins:wght@400;500;600&display=swap">
 <script>document.documentElement.classList.add("js")</script>
 <style>
@@ -184,52 +184,103 @@ footer{margin-top:80px;padding:26px 0 34px;border-top:1px solid var(--line);disp
 .pnum.pop{animation:pnum .6s cubic-bezier(.2,.9,.3,1.2)}
 @keyframes pnum{from{opacity:0;transform:translateY(-14px) scale(.9)}}
 .pcap{transition:transform .3s}
+.me{display:block;width:112px;height:112px;margin:0 auto 18px;border-radius:50%;object-fit:cover;object-position:center top;background:linear-gradient(160deg,#a9c1ff,#6d93ff);border:3px solid var(--blue)}
+.sh{margin:0 0 24px;font:600 clamp(30px,4vw,48px)/1.15 var(--sans)}
+.sg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.sc{display:flex;flex-direction:column;height:400px;padding:22px;border-radius:20px;color:#fff}
+.sc.blue{background:#e7f3fc;color:#111}
+.sc.navy{background:#1c2430}
+.sc.green{background:#14352b}
+.sc-art{height:200px;margin-bottom:auto}
+.sc-art img{width:100%;height:100%;object-fit:contain;border-radius:10px}
+.stat{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.stat b{font:400 40px/1.2 var(--disp);color:#2673c8}
+.sc h3{margin:16px 0 8px;font:600 22px/1.25 var(--sans)}
+.sc p{margin:0;font-size:14.5px;opacity:.75;min-height:4.8em}
+.sc:hover{box-shadow:0 0 0 2px var(--blue)}
+@media(max-width:900px){.sg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.sg{grid-template-columns:1fr}}
+.hero{padding-top:32px}
+.hero .badge{display:none}
+.hero h1{margin-top:0;font-size:clamp(28px,4vw,44px)}
+.hero p{margin-top:12px;font-size:15px;max-width:640px}
+.hero .btns{margin-top:18px}
+#reports{padding-top:48px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:28px;padding-top:40px}
+.pair section,.pair #reports{padding:0;min-width:0}
+.pair .w{width:100%}
+.pair .sh{font-size:clamp(17px,1.8vw,22px);margin-bottom:14px}
+.pair .sg{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.pair .sc{height:290px;padding:14px;border-radius:14px}
+.pair .sc-art{height:110px}
+.pair .stat b{font-size:clamp(20px,2.4vw,28px)}
+.pair .stat span{font-size:12px;text-align:center}
+.pair .sc h3{font-size:16px;margin:10px 0 6px}
+.pair .sc p{font-size:12.5px;line-height:1.5}
+@media(max-width:900px){.pair{grid-template-columns:1fr}}
+@media(max-width:420px){.pair .sg{grid-template-columns:1fr}}
+.pair .sc{height:auto;overflow:hidden}
+.pair .sc-art{height:auto;aspect-ratio:600/507;margin:-14px -14px auto}
+.pair .sc-art img{display:block;border-radius:0}
+:root{color-scheme:light;--bg:#fff;--panel:#f3f6fd;--line:#dbe2f2;--txt:#111a33;--mute:#515b78;--blue-l:#2347c5}
+header.nav{background:rgba(255,255,255,.88)}
+.menu,.pill.o{color:var(--txt)}
+.pill.o b{background:var(--blue);color:#fff}
+.hero p,.about p{color:#333d59}
+.sc.navy,.sc.green,.sc.blue{color:var(--txt);border:1px solid var(--line)}
+.sc.navy{background:#eef1f8}
+.sc.green{background:#e8f4ef}
+.sc.blue{background:#e7f3fc}
+.hero p{margin-top:0}
+.logo{white-space:nowrap}
+@media(max-width:400px){.logo{font-size:15px}}
+.pair section>.w,.pair .sg{height:100%}
+.pair section>.w{display:flex;flex-direction:column}
+.pair .sg{flex:1;height:auto}
+.pair .case-in{background:#f3f6fd;padding:12px;border-radius:14px}
+.pair .case:hover .case-in{background:#eaf0ff}
+.pair .case-preview{height:auto;aspect-ratio:600/507;padding:8px;margin-bottom:12px}
+.pair .ctop{margin-bottom:10px;flex-wrap:wrap;gap:6px}
+.pair .cn{font-size:22px}
+.pair .ctop .tag{font-size:10px;padding:3px 8px}
+.pair .case h3{font-size:16px}
+.pair .case p{font-size:12.5px;margin-bottom:12px}
+.pair .role{font-size:11px;color:var(--mute)}
+.pair .go{width:28px;height:28px;color:#fff}
+.pair .sc-art{margin-bottom:0}
 </style>
 </head>
 <body>
 <div class="prog" aria-hidden="true"></div>
 <header class="nav"><div class="w">
   <nav class="bar" aria-label="Main">
-    <ul class="l"><li><a href="#top">Home</a></li><li><a href="#work">Work</a></li><li><a href="#quantitative-report">Report</a></li></ul>
-    <a class="logo" href="#top"><i></i>STAN.</a>
+    <ul class="l"><li><a href="#top">Home</a></li><li><a href="#reports">Reports</a></li><li><a href="#work">UX/UI Design</a></li></ul>
+    <a class="logo" href="#top"><img src="data:image/png;base64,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" alt="" width="36" height="36" style="border-radius:50%">Stanslous Nhau</a>
     <ul class="r"><li><a href="#about">About</a></li><li><a href="#contact">Contact</a></li><li><a class="pill small" href="#contact">Let’s talk <b>→</b></a></li></ul>
     <button class="menu" type="button" id="menu" aria-expanded="false" aria-controls="drop">Menu</button>
   </nav>
-  <div class="drop" id="drop"><a href="#work">Design Case Studies</a><a href="#quantitative-report">Quantitative Report</a><a href="#about">About</a><a href="#contact">Contact</a><a class="pill" href="#contact">Let’s talk <b>→</b></a></div>
+  <div class="drop" id="drop"><a href="#reports">Reports</a><a href="#work">UX/UI Design</a><a href="#about">About</a><a href="#contact">Contact</a><a class="pill" href="#contact">Let’s talk <b>→</b></a></div>
 </div></header>
 
-<main>
-<div class="w hero" id="top">
+<main id="top">
+<div class="w hero">
+  
   <div class="badge"><b>New</b>UX Designer · Johannesburg</div>
-  <h1>Hello, I’m <em>Stan</em></h1>
+  
   <p>I bring research, systems thinking, AI-assisted workflows and product design together to understand how people, services and technology connect. My BCom in Statistics helps me question assumptions, spot patterns in evidence and make clearer design decisions.</p>
   <div class="btns"><a class="pill" href="#work">View my work <b>→</b></a><a class="pill o" href="#about">About me <b>→</b></a></div>
-  <div class="frame" id="frame">
-    <svg class="neon l" viewBox="0 0 200 140" aria-hidden="true"><path d="M10 70 L150 100M40 20 L120 90M80 5 L130 75M20 110 L120 60"/></svg>
-    <svg class="neon r" viewBox="0 0 200 140" aria-hidden="true"><path d="M10 70 L150 100M40 20 L120 90M80 5 L130 75M20 110 L120 60"/></svg>
-    <div class="blob" id="blob" role="img" aria-label="Portrait of Stanslous Nhau"><div class="in">SN<img src="assets/stan-portrait.png" alt="" onerror="this.remove()"></div></div>
   </div>
-  
-</div>
 
-<section id="work"><div class="w">
-  <div class="eyebrow rv">Selected work</div>
-  <h2 class="t rv">Design Case Studies</h2>
-  <p class="sub rv">Product design and service experience, from research to final designs.</p>
-  <div class="grid">
-    <article class="case rv"><a class="case-in" href="clinic-flow.html"><div class="case-preview clinic-preview"><img src="assets/clinic-flow-mockup.jpg" alt="Clinic Flow patient queue dashboard preview" loading="lazy"></div><div class="ctop"><span class="cn">01</span><span class="tag">Product / Service Design</span></div><h3>Clinic Flow</h3><p>Designing a clearer clinic operations experience to help staff monitor patient flow, manage queues and respond to delays.</p><div class="cfoot"><span class="role">Product design · Clinic operations concept</span><b class="go" aria-hidden="true">→</b></div></a></article>
-    <article class="case rv"><a class="case-in" href="rise.html"><div class="case-preview rise-preview"><img src="assets/rise-mockup.png" alt="RISE mobile banking app mockups" loading="lazy"></div><div class="ctop"><span class="cn">02</span><span class="tag">Product / UX</span></div><h3>RISE: Real Income, Steady Earnings</h3><p>Designing financial breathing room for young South Africans navigating the first months after a first paycheck.</p><div class="cfoot"><span class="role">Individual contributor · Financial wellbeing concept</span><b class="go" aria-hidden="true">→</b></div></a></article>
-  </div>
-</div></section>
-<section id="quantitative-report" aria-labelledby="quantitative-title"><div class="w">
-<div class="eyebrow rv">UX Research</div>
-<h2 class="t rv" id="quantitative-title">Quantitative Report</h2>
-<p class="sub rv">Using survey data and opportunity scoring to identify what should be fixed first.</p>
-<div class="grid">
-<article class="case rv"><a class="case-in" href="prepaid-electricity.html"><div class="case-preview report-preview"><img alt="Buying prepaid electricity on a phone: opportunity scores and payment confirmation preview" loading="lazy" src="assets/prepaid-electricity-cover.webp"/></div><div class="ctop"><span class="cn">01</span><span class="tag">Quantitative Research</span></div><h3>Buying Prepaid Electricity on a Phone</h3><p>What should be fixed first? A user satisfaction study using illustrative survey data to identify and prioritise unmet needs.</p><div class="cfoot"><span class="role">UX research · User satisfaction · Opportunity scoring</span><b aria-hidden="true" class="go">→</b></div></a></article>
+<div class="w pair">
+<section id="reports"><div class="w"><h2 class="sh rv">Selected reports</h2><div class="sg">
+<a class="sc blue rv" href="retail-case-study.html"><div class="sc-art"><svg viewBox="0 0 600 507" width="100%" height="100%" role="img" aria-label="Market Research Report" style="display:block"><rect width="600" height="507" fill="#3f728c"/><path d="M0 415L260 507H0Z" fill="#f2b83b"/><path d="M0 455L190 507H600V370Z" fill="#f4f7f8"/><g fill="#fff" font-family="Poppins,sans-serif" font-weight="600" font-size="52"><text x="50" y="150">MARKET</text><text x="50" y="212">RESEARCH</text><text x="50" y="274">REPORT</text></g></svg></div><h3>South African Retail</h3><p>Market research on where retail can still grow, and for whom.</p></a>
+<a class="sc navy rv" href="prepaid-electricity.html"><div class="sc-art"><svg viewBox="0 0 600 507" width="100%" height="100%" role="img" aria-label="Quantitative Research Report, prepaid electricity" style="display:block" font-family="Poppins,sans-serif" text-anchor="middle"><rect width="600" height="507" fill="#fff"/><rect x="265" y="35" width="70" height="70" fill="#8e2f34"/><text x="300" y="85" font-size="44" font-weight="600" fill="#fff">S.</text><g fill="#1f2a44" font-weight="600" font-size="48"><text x="300" y="190">QUANTITATIVE</text><text x="300" y="248">RESEARCH</text></g><path d="M0 312H600" stroke="#1f2a44" stroke-width="5"/><rect x="175" y="280" width="250" height="70" fill="#8e2f34"/><text x="300" y="329" font-size="40" font-weight="600" fill="#fff">REPORT</text><g font-size="22" fill="#44506a"><text x="300" y="430">Prepaid electricity</text><text x="300" y="464">Stanslous Nhau</text></g></svg></div><h3>Prepaid Electricity</h3><p>A quantitative report on what to fix first when buying electricity by phone.</p></a>
+</div></div></section>
+<section id="work"><div class="w"><h2 class="sh rv">Selected UX/UI design</h2><div class="sg">
+<article class="case rv"><a class="case-in" href="clinic-flow.html"><div class="case-preview clinic-preview"><img src="assets/clinic-flow-mockup.jpg" alt="Clinic Flow patient queue dashboard preview" loading="lazy"></div><div class="ctop"><span class="cn">01</span><span class="tag">Product / Service Design</span></div><h3>Clinic Flow</h3><p>Designing a clearer clinic operations experience to help staff monitor patient flow, manage queues and respond to delays.</p><div class="cfoot"><span class="role">Product design · Clinic operations concept</span><b class="go" aria-hidden="true">→</b></div></a></article>
+<article class="case rv"><a class="case-in" href="rise.html"><div class="case-preview rise-preview"><img src="assets/rise-mockup.png" alt="RISE mobile banking app mockups" loading="lazy"></div><div class="ctop"><span class="cn">02</span><span class="tag">Product / UX</span></div><h3>RISE: Real Income, Steady Earnings</h3><p>Designing financial breathing room for young South Africans navigating the first months after a first paycheck.</p><div class="cfoot"><span class="role">Individual contributor · Financial wellbeing concept</span><b class="go" aria-hidden="true">→</b></div></a></article>
+</div></div></section>
 </div>
-</div></section>
-
 <section id="about"><div class="w about">
   <div class="photo rv">SN<img src="assets/stan-about.jpg" alt="Stanslous Nhau presenting in a workshop" onerror="this.remove()"></div>
   <div>
@@ -262,10 +313,6 @@ footer{margin-top:80px;padding:26px 0 34px;border-top:1px solid var(--line);disp
   var bar=d.querySelector('.prog'),tk=false;
   function upd(){var h=d.documentElement.scrollHeight-innerHeight;bar.style.setProperty('--p',h>0?Math.min(scrollY/h,1):0);tk=false}
   addEventListener('scroll',function(){if(!tk){tk=true;requestAnimationFrame(upd)}},{passive:true});upd();
-  var fr=d.getElementById('frame'),bl=d.getElementById('blob');
-  if(!RM){fr.addEventListener('pointermove',function(e){var r=fr.getBoundingClientRect();bl.style.transform='translateX('+(((e.clientX-r.left)/r.width-.5)*24)+'px)'});fr.addEventListener('pointerleave',function(){bl.style.transform=''})}
-
-
 })();
 </script>
 </body>
