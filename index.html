@@ -248,6 +248,26 @@ header.nav{background:rgba(255,255,255,.88)}
 .pair .role{font-size:11px;color:var(--mute)}
 .pair .go{width:28px;height:28px;color:#fff}
 .pair .sc-art{margin-bottom:0}
+.pair .sc .cfoot{border-top:1px solid var(--line)}
+.pair .cfoot,.pair .sc .cfoot{border-top:0;padding-top:0;justify-content:flex-end}
+.pair .sc p{min-height:0}
+.pair .case p{margin-bottom:12px}
+.pair .sc h3,.pair .case h3{margin:10px 0 4px;font-size:16px;font-weight:600}
+.ft{align-self:flex-start;margin-top:12px;padding:3px 10px;border:1px solid var(--line);border-radius:99px;background:#fff;color:var(--blue-l);font-size:11px;font-weight:600}
+.pair .sc h3,.pair .case h3{margin-top:8px}
+.pair .sc.rv.in{transition:transform .3s,border-color .3s,opacity .3s}
+.pair .sc.rv.in:hover{transform:translateY(-5px);border-color:var(--blue);box-shadow:none}
+.sc .go{transition:transform .25s,background .25s}
+.sc:hover .go{transform:translateX(4px) rotate(-45deg);background:#fff;color:var(--blue)}
+.tags2{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.tags2 .ft{margin-top:0}
+.ft.sec{background:transparent;color:var(--mute)}
+.pair .sc,.pair .case-in{padding:14px;overflow:hidden}
+.pair .sc-art,.pair .case-preview{height:auto;min-height:0;aspect-ratio:600/507;margin:-14px -14px 0;width:auto;border-radius:0;flex:none}
+.tags2{margin-top:14px;min-height:26px}
+.pair .sc h3,.pair .case h3{margin:10px 0 6px;font:600 16px/1.3 var(--sans);text-wrap:nowrap}
+.pair .sc p,.pair .case p{margin:0 0 14px;font-size:12.5px;line-height:1.55;opacity:1;color:var(--mute);min-height:0}
+.pair .cfoot{margin-top:auto}
 </style>
 </head>
 <body>
@@ -273,12 +293,12 @@ header.nav{background:rgba(255,255,255,.88)}
 
 <div class="w pair">
 <section id="reports"><div class="w"><h2 class="sh rv">Selected reports</h2><div class="sg">
-<a class="sc blue rv" href="retail-case-study.html"><div class="sc-art"><svg viewBox="0 0 600 507" width="100%" height="100%" role="img" aria-label="Market Research Report" style="display:block"><rect width="600" height="507" fill="#3f728c"/><path d="M0 415L260 507H0Z" fill="#f2b83b"/><path d="M0 455L190 507H600V370Z" fill="#f4f7f8"/><g fill="#fff" font-family="Poppins,sans-serif" font-weight="600" font-size="52"><text x="50" y="150">MARKET</text><text x="50" y="212">RESEARCH</text><text x="50" y="274">REPORT</text></g></svg></div><h3>South African Retail</h3><p>Market research on where retail can still grow, and for whom.</p></a>
-<a class="sc navy rv" href="prepaid-electricity.html"><div class="sc-art"><svg viewBox="0 0 600 507" width="100%" height="100%" role="img" aria-label="Quantitative Research Report, prepaid electricity" style="display:block" font-family="Poppins,sans-serif" text-anchor="middle"><rect width="600" height="507" fill="#fff"/><rect x="265" y="35" width="70" height="70" fill="#8e2f34"/><text x="300" y="85" font-size="44" font-weight="600" fill="#fff">S.</text><g fill="#1f2a44" font-weight="600" font-size="48"><text x="300" y="190">QUANTITATIVE</text><text x="300" y="248">RESEARCH</text></g><path d="M0 312H600" stroke="#1f2a44" stroke-width="5"/><rect x="175" y="280" width="250" height="70" fill="#8e2f34"/><text x="300" y="329" font-size="40" font-weight="600" fill="#fff">REPORT</text><g font-size="22" fill="#44506a"><text x="300" y="430">Prepaid electricity</text><text x="300" y="464">Stanslous Nhau</text></g></svg></div><h3>Prepaid Electricity</h3><p>A quantitative report on what to fix first when buying electricity by phone.</p></a>
+<a class="sc blue rv" href="retail-case-study.html"><div class="sc-art"><svg viewBox="0 0 600 507" width="100%" height="100%" role="img" aria-label="Market Research Report" style="display:block"><rect width="600" height="507" fill="#3f728c"/><path d="M0 415L260 507H0Z" fill="#f2b83b"/><path d="M0 455L190 507H600V370Z" fill="#f4f7f8"/><g fill="#fff" font-family="Poppins,sans-serif" font-weight="600" font-size="52"><text x="50" y="150">MARKET</text><text x="50" y="212">RESEARCH</text><text x="50" y="274">REPORT</text></g></svg></div><div class="tags2"><span class="ft">Market Research</span><span class="ft sec">Retail</span></div><h3>South African Retail</h3><p>A desk study of competitors, shoppers and market forces to find where South African retail can still grow.</p><div class="cfoot"><b class="go" aria-hidden="true">→</b></div></a>
+<a class="sc navy rv" href="prepaid-electricity.html"><div class="sc-art"><svg viewBox="0 0 600 507" width="100%" height="100%" role="img" aria-label="Quantitative Research Report, prepaid electricity" style="display:block" font-family="Poppins,sans-serif" text-anchor="middle"><rect width="600" height="507" fill="#fff"/><rect x="265" y="35" width="70" height="70" fill="#8e2f34"/><text x="300" y="85" font-size="44" font-weight="600" fill="#fff">S.</text><g fill="#1f2a44" font-weight="600" font-size="48"><text x="300" y="190">QUANTITATIVE</text><text x="300" y="248">RESEARCH</text></g><path d="M0 312H600" stroke="#1f2a44" stroke-width="5"/><rect x="175" y="280" width="250" height="70" fill="#8e2f34"/><text x="300" y="329" font-size="40" font-weight="600" fill="#fff">REPORT</text><g font-size="22" fill="#44506a"><text x="300" y="430">Prepaid electricity</text><text x="300" y="464">Stanslous Nhau</text></g></svg></div><div class="tags2"><span class="ft">Quantitative Research</span><span class="ft sec">Energy</span></div><h3>Prepaid Electricity</h3><p>A survey-based study that scores user needs to show what to fix first when buying electricity by phone.</p><div class="cfoot"><b class="go" aria-hidden="true">→</b></div></a>
 </div></div></section>
 <section id="work"><div class="w"><h2 class="sh rv">Selected UX/UI design</h2><div class="sg">
-<article class="case rv"><a class="case-in" href="clinic-flow.html"><div class="case-preview clinic-preview"><img src="assets/clinic-flow-mockup.jpg" alt="Clinic Flow patient queue dashboard preview" loading="lazy"></div><div class="ctop"><span class="cn">01</span><span class="tag">Product / Service Design</span></div><h3>Clinic Flow</h3><p>Designing a clearer clinic operations experience to help staff monitor patient flow, manage queues and respond to delays.</p><div class="cfoot"><span class="role">Product design · Clinic operations concept</span><b class="go" aria-hidden="true">→</b></div></a></article>
-<article class="case rv"><a class="case-in" href="rise.html"><div class="case-preview rise-preview"><img src="assets/rise-mockup.png" alt="RISE mobile banking app mockups" loading="lazy"></div><div class="ctop"><span class="cn">02</span><span class="tag">Product / UX</span></div><h3>RISE: Real Income, Steady Earnings</h3><p>Designing financial breathing room for young South Africans navigating the first months after a first paycheck.</p><div class="cfoot"><span class="role">Individual contributor · Financial wellbeing concept</span><b class="go" aria-hidden="true">→</b></div></a></article>
+<article class="case rv"><a class="case-in" href="clinic-flow.html"><div class="case-preview clinic-preview"><img src="assets/clinic-flow-mockup.jpg" alt="Clinic Flow patient queue dashboard preview" loading="lazy"></div><div class="tags2"><span class="ft">Service Design</span><span class="ft sec">Healthcare</span></div><h3>Clinic Flow</h3><p>A dashboard concept that helps clinic staff follow patient flow, manage queues and respond to delays.</p><div class="cfoot"><b class="go" aria-hidden="true">→</b></div></a></article>
+<article class="case rv"><a class="case-in" href="rise.html"><div class="case-preview rise-preview"><img src="assets/rise-mockup.png" alt="RISE mobile banking app mockups" loading="lazy"></div><div class="tags2"><span class="ft">Product Design</span><span class="ft sec">Banking</span></div><h3>RISE</h3><p>A banking app concept that helps young South Africans manage money after their first paycheck.</p><div class="cfoot"><b class="go" aria-hidden="true">→</b></div></a></article>
 </div></div></section>
 </div>
 <section id="about"><div class="w about">
